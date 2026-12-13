@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WTR-Lab Listener</string>
+    <string name="paste_link_title">Tempel Link Login</string>
+    <string name="paste_link_hint">Tempel link wtr-lab.com di sini</string>
+    <string name="open_link_prompt">Buka link ini?</string>
+</resources>

@@ -1,0 +1,25 @@
+# Build output
+build/
+manual-build*/
+*.idsig
+*.unaligned.apk
+*.aligned.apk
+compiled.zip
+classes.jar
+gen/
+classes/
+dex/
+
+# Signing / secrets — never commit these
+*.keystore
+*.jks
+*.pem
+*.key
+.env
+local.properties
+
+# IDE / OS
+.gradle/
+.idea/
+*.iml
+.DS_Store
